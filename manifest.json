@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Social Media Redirect",
+  "version": "2.0",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

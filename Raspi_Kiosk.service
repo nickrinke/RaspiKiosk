@@ -1,0 +1,14 @@
+[Unit]
+Description=Raspi_Kiosk Service
+After=graphical.target
+
+[Service]
+User=$USER
+ExecStartPre=/bin/sleep 30
+ExecStart=/bin/bash /home/$USER/Raspi_Kiosk.sh
+Restart=always
+RestartSec=10s
+
+[Install]
+WantedBy=default.target
+
